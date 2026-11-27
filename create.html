@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0d9">
+  <title>Build Your Little Site | A Little Sunshine</title>
+  <link rel="icon" href="assets/images/favicon_icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/create.js" defer></script>
+</head>
+
+<body data-page="create">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="A Little Sunshine home">
+      <span class="brand-icon"><img src="assets/images/logo_cup.svg" alt="" class="icon-svg"></span>
+      <span>A Little Sunshine <small>site builder</small></span>
+    </a>
+    <span class="create-badge">✦ for the sender</span>
+  </header>
+
+  <main id="main" class="page-shell create-shell">
+
+    <div class="create-intro">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> make something lovely <span class="eyebrow-dot"></span>
+      </div>
+      <h1>Build your little <span class="heading-accent">comfort site.</span></h1>
+      <p class="intro">Fill in what you want to say to your person — personal fields start blank, and longer sections
+        come pre-filled with warm defaults you can keep or edit. When you're done, you'll get a shareable link to send
+        to them.</p>
+    </div>
+
+    <div class="step-progress" role="navigation" aria-label="Form progress">
+      <button type="button" class="step-dot is-active" data-step="1"
+        aria-current="step"><span>1</span><small>Basics</small></button>
+      <div class="step-line" aria-hidden="true"></div>
+      <button type="button" class="step-dot" data-step="2"><span>2</span><small>Letter</small></button>
+      <div class="step-line" aria-hidden="true"></div>
+      <button type="button" class="step-dot" data-step="3"><span>3</span><small>Flowers</small></button>
+      <div class="step-line" aria-hidden="true"></div>
+      <button type="button" class="step-dot" data-step="4"><span>4</span><small>Café</small></button>
+      <div class="step-line" aria-hidden="true"></div>
+      <button type="button" class="step-dot" data-step="5"><span>5</span><small>Happy place</small></button>
+    </div>
+
+    <div class="form-card">
+
+      <!-- STEP 1 · THE BASICS -->
+      <section class="form-step is-active" data-step="1" aria-label="Step 1: The Basics">
+        <div class="form-step-header">
+          <span class="form-step-icon">✦</span>
+          <div>
+            <h2>The basics</h2>
+            <p>Who is this for, who is it from, and what greets them on the front page?</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="friend-name">Recipient's name or nickname <span class="required-star"
+              aria-hidden="true">*</span></label>
+          <span class="form-hint">Shows everywhere — the homepage, the letter heading, and the letter greeting.</span>
+          <input type="text" id="friend-name" name="friend-name" autocomplete="off" required
+            placeholder="e.g. bestie, dear">
+          <span class="error-msg" hidden aria-live="polite">Please enter your friend's name or nickname.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="signoff">Your name / how you sign off</label>
+          <span class="form-hint">Appears as the handwritten signature at the end of the letter.</span>
+          <input type="text" id="signoff" name="signoff" placeholder="e.g. Your friend, always ♡">
+        </div>
+
+        <div class="form-group">
+          <label for="home-headline">Home page headline</label>
+          <span class="form-hint">Shown right under "Hey, [name]." on the home page.</span>
+          <input type="text" id="home-headline" name="home-headline" placeholder="e.g. Having a rough day?">
+        </div>
+
+        <div class="form-group">
+          <label for="home-intro">Home page welcome note</label>
+          <span class="form-hint">The short intro paragraph on the home page.</span>
+          <textarea id="home-intro" name="home-intro" rows="3"></textarea>
+        </div>
+
+        <div class="form-divider"><span>♡ The envelope</span></div>
+        <p class="form-section-desc">The interactive envelope on the home page. When they tap it, a little message
+          slides out.</p>
+
+        <div class="form-group">
+          <label for="envelope-label">Envelope front label</label>
+          <span class="form-hint">The small handwritten tag on the card inside the envelope.</span>
+          <input type="text" id="envelope-label" name="envelope-label" placeholder="e.g. to my favourite person">
+        </div>
+
+        <div class="form-group">
+          <label for="envelope-msg">Envelope inner message</label>
+          <span class="form-hint">Slides out when the envelope opens. Keep it short — 2 to 4 lines works best. Press
+            Enter for a new line.</span>
+          <textarea id="envelope-msg" name="envelope-msg" rows="4"
+            placeholder="e.g. you are loved&#10;more than you know.&#10;have a great day!"></textarea>
+        </div>
+      </section>
+
+      <!-- STEP 2 · THE LETTER & MEMORIES -->
+      <section class="form-step" data-step="2" aria-label="Step 2: The Letter and Memories" aria-hidden="true">
+        <div class="form-step-header">
+          <span class="form-step-icon"><img src="assets/images/letter_icon.svg" alt="" class="icon-svg"></span>
+          <div>
+            <h2>The letter</h2>
+            <p>A proper note, written just for them. The opening "Hey [name]," is added automatically. Leave extra
+              paragraphs blank if you want a shorter letter.</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="letter-p0">Paragraph 1</label>
+          <textarea id="letter-p0" name="letter-p0" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="letter-p1">Paragraph 2</label>
+          <textarea id="letter-p1" name="letter-p1" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="letter-p2">Paragraph 3</label>
+          <textarea id="letter-p2" name="letter-p2" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="letter-p3">Paragraph 4</label>
+          <textarea id="letter-p3" name="letter-p3" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="letter-p4">Paragraph 5</label>
+          <textarea id="letter-p4" name="letter-p4" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="letter-signoff">Letter sign-off line</label>
+          <span class="form-hint">The line just before your signature — e.g. a warm closing thought.</span>
+          <input type="text" id="letter-signoff" name="letter-signoff"
+            placeholder="e.g. Sending you the biggest imaginary hug,">
+        </div>
+
+        <div class="form-divider"><span>✦ Shared memories</span></div>
+        <p class="form-section-desc">These rotate on the letter page when they tap "Another little memory." Write 1–4
+          real moments or inside jokes (leave unused ones blank).</p>
+
+        <div class="form-group">
+          <label for="memory-0">Memory 1</label>
+          <textarea id="memory-0" name="memory-0" rows="2"
+            placeholder="e.g. Remember all those silly conversations that somehow turned into the best part of the day?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="memory-1">Memory 2</label>
+          <textarea id="memory-1" name="memory-1" rows="2"
+            placeholder="e.g. Remember laughing at something completely ridiculous and not being able to stop?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="memory-2">Memory 3</label>
+          <textarea id="memory-2" name="memory-2" rows="2"
+            placeholder="e.g. An inside joke or a quiet moment you both still talk about…"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="memory-3">Memory 4</label>
+          <textarea id="memory-3" name="memory-3" rows="2"
+            placeholder="e.g. Something small they did that meant a lot to you…"></textarea>
+        </div>
+      </section>
+
+      <!-- STEP 3 · FLOWERS -->
+      <section class="form-step" data-step="3" aria-label="Step 3: Flowers" aria-hidden="true">
+        <div class="form-step-header">
+          <span class="form-step-icon"><img src="assets/images/flowers1.png" alt="" class="icon-svg"></span>
+          <div>
+            <h2>Flowers, just because</h2>
+            <p>Your recipient picks a bouquet, and each one reveals a hidden note from you.</p>
+          </div>
+        </div>
+
+        <div class="flower-form-card flower-form-peach">
+          <div class="flower-form-label">✿ The Sunny One <small>· for soft days</small></div>
+          <div class="form-group">
+            <label for="flower-daisy-title">Note title</label>
+            <span class="form-hint">A short headline for the note, e.g. "A pocket-sized bit of sunshine"</span>
+            <input type="text" id="flower-daisy-title" name="flower-daisy-title"
+              placeholder="e.g. A pocket-sized bit of sunshine">
+          </div>
+          <div class="form-group">
+            <label for="flower-daisy-text">Note message</label>
+            <textarea id="flower-daisy-text" name="flower-daisy-text" rows="3"></textarea>
+          </div>
+        </div>
+
+        <div class="flower-form-card flower-form-green">
+          <div class="flower-form-label">❀ The You've-Got-This <small>· for brave hearts</small></div>
+          <div class="form-group">
+            <label for="flower-tulip-title">Note title</label>
+            <input type="text" id="flower-tulip-title" name="flower-tulip-title"
+              placeholder="e.g. A reminder of how strong you are">
+          </div>
+          <div class="form-group">
+            <label for="flower-tulip-text">Note message</label>
+            <textarea id="flower-tulip-text" name="flower-tulip-text" rows="3"></textarea>
+          </div>
+        </div>
+
+        <div class="flower-form-card flower-form-lilac">
+          <div class="flower-form-label">✾ The Just-Because <small>· for no reason at all</small></div>
+          <div class="form-group">
+            <label for="flower-wildflower-title">Note title</label>
+            <input type="text" id="flower-wildflower-title" name="flower-wildflower-title"
+              placeholder="e.g. No reason needed">
+          </div>
+          <div class="form-group">
+            <label for="flower-wildflower-text">Note message</label>
+            <textarea id="flower-wildflower-text" name="flower-wildflower-text" rows="3"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 4 · THE CAFÉ -->
+      <section class="form-step" data-step="4" aria-label="Step 4: The Café" aria-hidden="true">
+        <div class="form-step-header">
+          <span class="form-step-icon"><img src="assets/images/logo_cup.svg" alt="" class="icon-svg"></span>
+          <div>
+            <h2>The comfort café</h2>
+            <p>They browse a menu and get a little message from you when they "order" something.</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cafe-intro">Café welcome message</label>
+          <span class="form-hint">The intro line shown at the top of the café page.</span>
+          <textarea id="cafe-intro" name="cafe-intro" rows="2"></textarea>
+        </div>
+
+        <div class="form-divider"><span>✦ The menu</span></div>
+        <p class="form-section-desc">Each item has a card on the menu (illustration + name + short subtitle) and a fun
+          message that pops up when they order it. Make the order message personal — an inside joke works great here.
+        </p>
+
+        <div class="food-form-grid">
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/momos.svg" alt=""></span>
+              <strong>Item 1</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-momos-name">Menu name</label>
+              <input type="text" id="food-momos-name" name="food-momos-name" placeholder="e.g. Momos">
+            </div>
+            <div class="form-group">
+              <label for="food-momos-desc">Card subtitle <span class="form-hint-inline">short, shown on the menu
+                  card</span></label>
+              <input type="text" id="food-momos-desc" name="food-momos-desc"
+                placeholder="e.g. One plate, unlimited gossip.">
+            </div>
+            <div class="form-group">
+              <label for="food-momos-line">Order message <span class="form-hint-inline">shown when tapped</span></label>
+              <textarea id="food-momos-line" name="food-momos-line" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/noodles.svg"
+                  alt=""></span>
+              <strong>Item 2</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-noodles-name">Menu name</label>
+              <input type="text" id="food-noodles-name" name="food-noodles-name" placeholder="e.g. Noodles">
+            </div>
+            <div class="form-group">
+              <label for="food-noodles-desc">Card subtitle <span class="form-hint-inline">short</span></label>
+              <input type="text" id="food-noodles-desc" name="food-noodles-desc">
+            </div>
+            <div class="form-group">
+              <label for="food-noodles-line">Order message</label>
+              <textarea id="food-noodles-line" name="food-noodles-line" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/pizza.svg" alt=""></span>
+              <strong>Item 3</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-pizza-name">Menu name</label>
+              <input type="text" id="food-pizza-name" name="food-pizza-name" placeholder="e.g. Pizza">
+            </div>
+            <div class="form-group">
+              <label for="food-pizza-desc">Card subtitle <span class="form-hint-inline">short</span></label>
+              <input type="text" id="food-pizza-desc" name="food-pizza-desc">
+            </div>
+            <div class="form-group">
+              <label for="food-pizza-line">Order message</label>
+              <textarea id="food-pizza-line" name="food-pizza-line" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/fries.svg" alt=""></span>
+              <strong>Item 4</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-fries-name">Menu name</label>
+              <input type="text" id="food-fries-name" name="food-fries-name" placeholder="e.g. Fries">
+            </div>
+            <div class="form-group">
+              <label for="food-fries-desc">Card subtitle <span class="form-hint-inline">short</span></label>
+              <input type="text" id="food-fries-desc" name="food-fries-desc">
+            </div>
+            <div class="form-group">
+              <label for="food-fries-line">Order message</label>
+              <textarea id="food-fries-line" name="food-fries-line" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/cupcake.svg"
+                  alt=""></span>
+              <strong>Item 5</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-cake-name">Menu name</label>
+              <input type="text" id="food-cake-name" name="food-cake-name" placeholder="e.g. Cupcake">
+            </div>
+            <div class="form-group">
+              <label for="food-cake-desc">Card subtitle <span class="form-hint-inline">short</span></label>
+              <input type="text" id="food-cake-desc" name="food-cake-desc">
+            </div>
+            <div class="form-group">
+              <label for="food-cake-line">Order message</label>
+              <textarea id="food-cake-line" name="food-cake-line" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="food-form-card">
+            <div class="food-form-card-header">
+              <span class="food-form-emoji-preview" aria-hidden="true"><img src="assets/images/coffee.svg"
+                  alt=""></span>
+              <strong>Item 6</strong>
+            </div>
+            <div class="form-group">
+              <label for="food-cocoa-name">Menu name</label>
+              <input type="text" id="food-cocoa-name" name="food-cocoa-name" placeholder="e.g. Warm drink">
+            </div>
+            <div class="form-group">
+              <label for="food-cocoa-desc">Card subtitle <span class="form-hint-inline">short</span></label>
+              <input type="text" id="food-cocoa-desc" name="food-cocoa-desc">
+            </div>
+            <div class="form-group">
+              <label for="food-cocoa-line">Order message</label>
+              <textarea id="food-cocoa-line" name="food-cocoa-line" rows="2"></textarea>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- STEP 5 · HAPPY PLACE -->
+      <section class="form-step" data-step="5" aria-label="Step 5: Happy Place" aria-hidden="true">
+        <div class="form-step-header">
+          <span class="form-step-icon">☀</span>
+          <div>
+            <h2>The happy place</h2>
+            <p>A note jar, compliments, and the final closing message — all written by you.</p>
+          </div>
+        </div>
+
+        <div class="form-divider"><span>✦ Note jar — mood messages</span></div>
+        <p class="form-section-desc">Your friend picks a mood and your message appears. Write something comforting and
+          specific to them.</p>
+
+        <div class="form-group">
+          <label for="note-overthinking">✦ When I'm overthinking</label>
+          <textarea id="note-overthinking" name="note-overthinking" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="note-laugh">✿ When I need a laugh</label>
+          <textarea id="note-laugh" name="note-laugh" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="note-alone">♡ When I feel alone</label>
+          <textarea id="note-alone" name="note-alone" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="note-tired">☽ When I'm exhausted</label>
+          <textarea id="note-tired" name="note-tired" rows="3"></textarea>
+        </div>
+
+        <div class="form-divider"><span>✦ Compliments &amp; reminders</span></div>
+        <p class="form-section-desc">These rotate when they tap "Give me another reminder." Leave unused ones blank if
+          you want fewer.</p>
+
+        <div class="form-group">
+          <label for="compliment-heading">Reminder card heading</label>
+          <input type="text" id="compliment-heading" name="compliment-heading">
+        </div>
+        <div class="form-group">
+          <label for="compliment-0">Compliment 1</label>
+          <input type="text" id="compliment-0" name="compliment-0">
+        </div>
+        <div class="form-group">
+          <label for="compliment-1">Compliment 2</label>
+          <input type="text" id="compliment-1" name="compliment-1">
+        </div>
+        <div class="form-group">
+          <label for="compliment-2">Compliment 3</label>
+          <input type="text" id="compliment-2" name="compliment-2">
+        </div>
+        <div class="form-group">
+          <label for="compliment-3">Compliment 4</label>
+          <input type="text" id="compliment-3" name="compliment-3">
+        </div>
+        <div class="form-group">
+          <label for="compliment-4">Compliment 5</label>
+          <input type="text" id="compliment-4" name="compliment-4">
+        </div>
+
+        <div class="form-divider"><span>☀ Final closing note</span></div>
+        <p class="form-section-desc">The very last thing your recipient sees at the bottom of the Happy Place page.</p>
+
+        <div class="form-group">
+          <label for="final-headline">Handwritten line</label>
+          <input type="text" id="final-headline" name="final-headline">
+        </div>
+        <div class="form-group">
+          <label for="final-title">Closing heading</label>
+          <input type="text" id="final-title" name="final-title">
+        </div>
+        <div class="form-group">
+          <label for="final-text">Closing paragraph</label>
+          <textarea id="final-text" name="final-text" rows="3"></textarea>
+        </div>
+      </section>
+
+      <div class="step-nav">
+        <button class="button button-secondary" id="btn-prev" type="button" disabled>← Back</button>
+        <span id="step-counter" class="step-counter-label" aria-live="polite">Step 1 of 5</span>
+        <button class="button button-primary" id="btn-next" type="button">Next →</button>
+      </div>
+
+    </div>
+
+    <div id="link-result" class="link-result" hidden>
+      <div class="link-result-inner">
+        <div class="link-result-top">
+          <span class="link-result-icon" aria-hidden="true">✦</span>
+          <div>
+            <p class="card-kicker">your personalised link is ready</p>
+            <h2>Share this with <span data-friend-name>your friend</span>!</h2>
+            <p>Send them this link. When they open it, everything will be personalised just for them. The link opens on
+              the home page — they can explore from there.</p>
+          </div>
+        </div>
+        <div class="link-box">
+          <input type="text" id="generated-link" class="link-input" readonly aria-label="Your generated shareable link">
+          <button class="button button-primary" id="copy-btn" type="button">Copy link</button>
+        </div>
+        <p id="link-mode-note" class="tiny-note" aria-live="polite"></p>
+        <div class="link-actions">
+          <button class="button button-secondary" id="preview-btn" type="button">Preview the site ↗</button>
+          <span class="tiny-note">Opens in a new tab so you can check everything before sending.</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>made with a little extra care <span aria-hidden="true">♡</span></span>
+    <span>your comfort café · <span data-year></span></span>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0d9">
+  <meta name="description" content="A tiny comfort café made just to remind a friend they matter.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Little Sunshine for You ☀">
+  <meta property="og:description" content="A tiny comfort café with a personal letter, flowers, snacks, and reminders made just for you.">
+  <meta name="twitter:card" content="summary">
+  <title>A Little Sunshine for You ☀</title>
+  <link rel="icon" href="assets/images/favicon_icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="A Little Sunshine for You home"><span class="brand-icon"><img src="assets/images/logo_cup.svg" alt="" class="icon-svg"></span><span>A Little Sunshine <small>your tiny comfort café</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ <span class="sr-only">Toggle navigation</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="letter.html">A letter</a><a href="flowers.html">Flowers</a><a href="cafe.html">The café</a><a href="happy-place.html">Happy place</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page-shell">
+    <div class="eyebrow"><span class="eyebrow-dot"></span> a little place made with care <span class="eyebrow-dot"></span></div>
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <p class="handwritten tiny-note">Pssst... this is for you!</p>
+        <h1>Hey, <span data-friend-name>friend</span>.<br><span class="heading-accent" data-home-headline>Having a rough day?</span></h1>
+        <p class="intro" data-home-intro>You don't have to fix everything today. Consider this a tiny corner of the internet with warm drinks, silly snacks, flowers, and a friend in your corner.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="letter.html">Open your little surprise <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="cafe.html">Skip to the snacks →</a>
+        </div>
+        <div class="little-proof"><span class="avatar-stack" aria-hidden="true"><span>✿</span><span>♡</span><span>☀</span></span><span>Made with friendship, not pressure.</span></div>
+      </div>
+      <div class="hero-art" aria-label="A cute illustrated envelope waiting to be opened">
+        <span class="float doodle-star star-one" aria-hidden="true">✦</span><span class="float doodle-heart heart-one" aria-hidden="true">♡</span><span class="float doodle-flower flower-one" aria-hidden="true">✿</span><span class="float doodle-sparkle sparkle-one" aria-hidden="true">✧</span>
+        <div class="art-label label-top">msg</div>
+        <button class="envelope-button" id="envelope-toggle" type="button" aria-label="Open the envelope" aria-pressed="false">
+          <span class="envelope-shadow"></span><span class="envelope-letter"><span data-envelope-label>to my favourite person</span><strong data-envelope-msg>you are loved<br>more than you know.<br>have a great day!</strong><span class="letter-heart">♡</span></span><span class="envelope-body"><span class="envelope-fold"></span><span class="envelope-flap"></span><span class="envelope-seal">♥</span></span>
+        </button>
+        <p class="art-hint" id="envelope-hint">Tap the envelope. It has a tiny secret.</p>
+        <div class="art-label label-bottom">sealed with a hug <span aria-hidden="true">♡</span></div>
+      </div>
+    </section>
+
+    <section class="welcome-strip" aria-label="What's inside">
+      <div class="strip-item"><span class="strip-emoji"><img src="assets/images/letter_icon.svg" alt="" class="icon-svg"></span><span><strong>A kind little letter</strong><small>Words for a heavy day</small></span></div>
+      <span class="strip-plus" aria-hidden="true">+</span>
+      <div class="strip-item"><span class="strip-emoji"><img src="assets/images/flowers1.png" alt="" class="icon-svg"></span><span><strong>Flowers, just because</strong><small>No special occasion needed</small></span></div>
+      <span class="strip-plus" aria-hidden="true">+</span>
+      <div class="strip-item"><span class="strip-emoji"><img src="assets/images/momos.svg" alt="" class="icon-svg"></span><span><strong>Comfort food</strong><small>Zero calories, infinite love</small></span></div>
+    </section>
+    <section class="closing-note"><span aria-hidden="true">☀</span><p>There is no need to smile on command. Just take what you need from this little place.</p><span aria-hidden="true">☀</span></section>
+  </main>
+  <footer class="site-footer"><span>made with a little extra care <span aria-hidden="true">♡</span></span><span><a class="footer-create-link" href="create.html">personalise one for a friend ✦</a> · your comfort café · <span data-year></span></span></footer>
+</body>
+</html>

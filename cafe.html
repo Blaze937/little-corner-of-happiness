@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0d9">
+  <title>The Comfort Café | A Little Sunshine</title>
+  <link rel="icon" href="assets/images/favicon_icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="cafe"><a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-icon"><img src="assets/images/logo_cup.svg" alt="" class="icon-svg"></span><span>A Little
+        Sunshine <small>your tiny comfort café</small></span></a><button class="menu-toggle" type="button"
+      aria-expanded="false" aria-controls="site-nav">☰ <span class="sr-only">Toggle navigation</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+        href="letter.html">A letter</a><a href="flowers.html">Flowers</a><a href="cafe.html" aria-current="page">The
+        café</a><a href="happy-place.html">Happy place</a></nav>
+  </header>
+  <main id="main" class="page-shell inner-page">
+    <div class="page-heading">
+      <p class="eyebrow">chapter 03 · the comfort café</p>
+      <h1>Today's menu: <span class="heading-accent">a little comfort.</span></h1>
+      <p class="intro" data-cafe-intro>Everything here is free and comes with zero judgement. Order whatever you like.</p>
+    </div>
+    <div class="cafe-counter">
+      <div><span class="counter-icon" aria-hidden="true"><img src="assets/images/coffee.svg" alt="" class="icon-svg"></span><span><strong>Table for two?</strong><small>One for
+            you, one for your worries (they have to sit quietly).</small></span></div><span class="open-sign"><span
+          class="open-dot"></span> OPEN-ish</span>
+    </div>
+    <section class="menu-grid" aria-label="Comfort café menu">
+      <button class="food-card food-pink" type="button" data-food="momos"><span class="food-emoji"
+          aria-hidden="true"><img src="assets/images/momos.svg" alt=""></span><span class="food-name">Momos</span><span class="food-desc">One plate, unlimited gossip.</span><span class="food-price">Free · virtual treat</span></button>
+      <button class="food-card food-green" type="button" data-food="noodles"><span class="food-emoji" aria-hidden="true"><img src="assets/images/noodles.svg" alt=""></span><span class="food-name">Noodles</span><span class="food-desc">Slurp away one small worry.</span><span class="food-price">Free · virtual treat</span></button>
+      <button class="food-card food-yellow" type="button" data-food="pizza"><span class="food-emoji" aria-hidden="true"><img src="assets/images/pizza.svg" alt=""></span><span class="food-name">Pizza</span><span class="food-desc">Extra cheese, zero judgement.</span><span class="food-price">Free · virtual treat</span></button>
+      <button class="food-card food-lilac" type="button" data-food="fries"><span class="food-emoji" aria-hidden="true"><img src="assets/images/fries.svg" alt=""></span><span class="food-name">Fries</span><span class="food-desc">For emergency snack situations.</span><span class="food-price">Free · virtual treat</span></button>
+      <button class="food-card food-blue" type="button" data-food="cake"><span class="food-emoji" aria-hidden="true"><img src="assets/images/cupcake.svg" alt=""></span><span class="food-name">Cupcake</span><span class="food-desc">A small treat for a big human.</span><span class="food-price">Free · virtual treat</span></button>
+      <button class="food-card food-cream" type="button" data-food="cocoa"><span class="food-emoji" aria-hidden="true"><img src="assets/images/coffee.svg" alt=""></span><span class="food-name">Warm drink</span><span class="food-desc">Warm, cozy, and entirely on your side.</span><span class="food-price">Free · virtual treat</span></button>
+    </section>
+    <section class="chef-special">
+      <div class="chef-doodle" aria-hidden="true"><img src="assets/images/chef.svg" alt=""><span>✦</span></div>
+      <div class="chef-copy">
+        <p class="card-kicker">the chef recommends</p>
+        <h2>Can't decide? Let the café decide.</h2>
+        <p id="food-result" aria-live="polite">Today's special is waiting to be picked.</p><button
+          class="button button-primary" id="chef-pick" type="button">Surprise me, chef! <span
+            aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+    <div class="page-next"><a class="button button-primary" href="happy-place.html">Next: your happy place <span
+          aria-hidden="true">→</span></a></div>
+  </main>
+  <footer class="site-footer"><span>made with a little extra care <span aria-hidden="true">♡</span></span><span>your
+      comfort café · <span data-year></span></span></footer>
+</body>
+
+</html>
